@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# SQL Server local artifacts
+*.bak
+*.trn
+
+# Generated seed data (regenerate via seed.py — keeps the repo small)
+**/seed.sql
+
+# Local-only files — work-source references and personal notes,
+# kept for context but not part of the public portfolio.
+women-health-link.sql
+SQLQuery_AssessmentsQA_Updated.sql
+ROADMAP.md
